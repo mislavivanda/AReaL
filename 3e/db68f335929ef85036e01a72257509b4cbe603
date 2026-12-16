@@ -1,0 +1,72 @@
+tests/infra/sandbox/daytona_fakes.py
+  s_9411f274474a01::t_38f4f8df1c4f50 1-163
+  s_9411f274474a01::t_f60c2f4efa9095 164-169
+tests/infra/sandbox/test_daytona_sdk_api.py
+  s_9411f274474a01::t_44682d6cfe1746 1-113,116
+  s_9411f274474a01::t_2f5cd1c86a6090 114-115,117-121
+areal/infra/sandbox/_sdk.py
+  s_9411f274474a01::t_65b1f46a69af0b 197-205,208-210
+  s_9411f274474a01::t_12414a8c7a56d7 34-35
+  s_9411f274474a01::t_4bce5037c4e549 1-19,21-33,36-99,101-140,142-160,167-178,180,189-196,211-219,221-233
+  s_9411f274474a01::t_dbd074ac2e0150 161-166
+  s_9411f274474a01::t_be24732a701339 20
+  s_9411f274474a01::t_9ba1803c45cadf 100
+  s_9411f274474a01::t_16416f6995c809 141
+  s_9411f274474a01::t_bb6e13cf0091f5 179
+  s_9411f274474a01::t_0da81fef4bc410 181-183,186-188
+  s_9411f274474a01::t_30ddaa75921622 206-207
+  s_9411f274474a01::t_3a1e85053fac01 220
+  s_9411f274474a01::t_c391fd8d2cdcf0 234
+areal/infra/sandbox/runner.py
+  s_9411f274474a01::t_39aa6f394192f6 295-298
+  s_9411f274474a01::t_0268528c6d94ac 9,12,18-22,24-27,30,34-36,52-54,59-85,90,99-100,105-106,118-119,121,174,181-185,188-199,201,206-213,245,248-250,252-257,259-266,268-270,273-290,301-313,316-319,321-323,342,347-348
+  s_9411f274474a01::t_2ec01a3a26ef87 23
+  s_9411f274474a01::t_705c1b8c004949 258
+  s_9411f274474a01::t_1013f8575d224c 267
+  s_9411f274474a01::t_2fffb719e99f73 291-294
+  s_9411f274474a01::t_fd9407feb6afb9 299-300
+  s_9411f274474a01::t_7b6632561d8c51 355-361
+tests/infra/sandbox/test_runner.py
+  s_9411f274474a01::t_a07d942f7f193c 7,9,13-14,19-22,24-44,73-345,385,393
+  s_9411f274474a01::t_18648bcd0aa5e5 394,401-402,404,408,419
+areal/infra/sandbox/__init__.py
+  s_9411f274474a01::t_3f5db0549ffc03 5-6
+areal/infra/sandbox/_client.py
+  s_9411f274474a01::t_d54f6a0e3b8e0f 11-12,26,31,43-54,74-80,108
+areal/utils/logging.py
+  s_9411f274474a01::t_1832edf4cc10c6 113
+examples/sandbox_daytona/README.md
+  s_9411f274474a01::t_6f9713bfddeea3 22-23,25-45
+examples/tir/README.md
+  s_9411f274474a01::t_3f4eb0c686d34f 228-236
+examples/tir/tests/test_daytona_python_tool.py
+  s_9411f274474a01::t_6dfe4ae4870b52 8,24-49,57-208,261-278
+examples/tir/tools/daytona_python_tool.py
+  s_9411f274474a01::t_28a64ca6defdf1 6,10-18,25,37,43-44,49-50,59-60,62-63,94,98-99,101-128,140,143-151,153,155,157-175,183-184,186,189-190
+pyproject.toml
+  s_9411f274474a01::t_c2859258734dd5 183
+pyproject.vllm.toml
+  s_9411f274474a01::t_1137c55b9f4408 197
+tests/infra/sandbox/test_client_manager.py
+  s_9411f274474a01::t_330279cb25f03f 5-6,11,52-54,59,64-65,69-82,88
+uv.lock
+  s_9411f274474a01::t_7b92c15224a6e2 269,275,277,508,1439,1442,1446,1448,1450,4685,4715-4721
+uv.vllm.lock
+  s_9411f274474a01::t_8c1a87947b862b 475,1408,1411,1415,1417,1419
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3edb68f335929ef85036e01a72257509b4cbe603",
+  "prompts": {},
+  "sessions": {
+    "s_9411f274474a01": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d80d5c000ffeMz0Ege70Yek8kr",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
