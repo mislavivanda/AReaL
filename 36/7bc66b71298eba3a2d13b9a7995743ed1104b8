@@ -1,0 +1,27 @@
+tests/infra/sandbox/test_runner.py
+  s_f6b0c05fdb0413::t_399f839174a5e6 330-340,347
+examples/tir/tools/daytona_python_tool.py
+  s_f6b0c05fdb0413::t_399f839174a5e6 180-181
+  s_f6b0c05fdb0413::t_8b170f0e11d0cf 174-179
+areal/infra/sandbox/_sdk.py
+  s_f6b0c05fdb0413::t_399f839174a5e6 346-347,354-357
+examples/tir/tests/test_daytona_python_tool.py
+  s_f6b0c05fdb0413::t_399f839174a5e6 144,155,158-159,164,175-189
+  s_f6b0c05fdb0413::t_8b170f0e11d0cf 190-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "367bc66b71298eba3a2d13b9a7995743ed1104b8",
+  "prompts": {},
+  "sessions": {
+    "s_f6b0c05fdb0413": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d334ac82dffeguSMS6pqUqBfwU",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
