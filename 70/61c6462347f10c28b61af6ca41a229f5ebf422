@@ -1,0 +1,49 @@
+tests/infra/sandbox/test_runner.py
+  s_f6b0c05fdb0413::t_7c78816947a9be 94
+areal/infra/sandbox/_client.py
+  s_f6b0c05fdb0413::t_0d6dd22d5a6021 11,25-27,44-46
+examples/sandbox_daytona/README.md
+  s_f6b0c05fdb0413::t_b56ef9752a6f7d 22-23,44-45
+  s_f6b0c05fdb0413::t_b9da54a95d6268 38-39,43
+areal/infra/sandbox/runner.py
+  s_f6b0c05fdb0413::t_0d6dd22d5a6021 70-71
+examples/tir/tool_manager.py
+  s_f6b0c05fdb0413::t_0d6dd22d5a6021 24
+tests/infra/sandbox/test_daytona_sdk_api.py
+  s_f6b0c05fdb0413::t_fc42b72c9349a3 17-18,55,58-59,66,71-76
+  s_f6b0c05fdb0413::t_c2a84edc83e45c 77-78
+areal/infra/sandbox/__init__.py
+  s_f6b0c05fdb0413::t_0d6dd22d5a6021 6
+examples/tir/README.md
+  s_f6b0c05fdb0413::t_b56ef9752a6f7d 228-230
+areal/infra/sandbox/_sdk.py
+  s_f6b0c05fdb0413::t_2b955a883f56e8 50,53
+uv.lock
+  s_e9c6ccaf9667f0::t_d47c0c781819c9 1441,1450,1452
+uv.vllm.lock
+  s_e9c6ccaf9667f0::t_f5b96490bc8f27 1410,1419,1421
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7061c6462347f10c28b61af6ca41a229f5ebf422",
+  "prompts": {},
+  "sessions": {
+    "s_e9c6ccaf9667f0": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d331fcb20ffe6ZKNe1juQdbxEl",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    },
+    "s_f6b0c05fdb0413": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d334ac82dffeguSMS6pqUqBfwU",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
