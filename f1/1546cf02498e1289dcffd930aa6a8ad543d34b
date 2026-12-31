@@ -1,0 +1,25 @@
+areal/infra/sandbox/_sdk.py
+  s_f6b0c05fdb0413::t_8b01ae7ab7d219 142-144
+areal/infra/sandbox/runner.py
+  s_f6b0c05fdb0413::t_1d39f3e62552a2 66-68
+examples/sandbox_daytona/README.md
+  s_f6b0c05fdb0413::t_26c07d907b789e 37-40
+examples/tir/README.md
+  s_f6b0c05fdb0413::t_9db2bd46b17e93 236-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f11546cf02498e1289dcffd930aa6a8ad543d34b",
+  "prompts": {},
+  "sessions": {
+    "s_f6b0c05fdb0413": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d334ac82dffeguSMS6pqUqBfwU",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
